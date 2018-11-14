@@ -1,0 +1,1 @@
+- [How do I copy a tab&#39;s title in Chrome? - Super User](https://superuser.com/a/1375343/963671)
